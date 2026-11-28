@@ -30,6 +30,9 @@ public class FlyerEnemy : EnemyBase
     [Header("Kembali")]
     [SerializeField] private float returnSpeed = 4f;
 
+    [Header("Suara terbang")]
+    [SerializeField] private float soundRange = 10f;
+
     private enum State { Patrol, Telegraph, Dive, Return }
     private State state = State.Patrol;
 
@@ -43,6 +46,7 @@ public class FlyerEnemy : EnemyBase
     private Transform modelRoot; // flyer-rigged (objek Animator)
     private Vector3 baseScale;   // Scale dari scene, disimpan sebelum Animator menimpa
     private BoxCollider boxCollider;
+    private AudioSource flySoundSource;
 
     protected override void Awake()
     {
@@ -52,6 +56,7 @@ public class FlyerEnemy : EnemyBase
         modelRoot = anim.transform;
         baseScale = modelRoot.localScale; // Simpan scale scene (mis. 69.5)
         boxCollider = GetComponent<BoxCollider>();
+        flySoundSource = GetComponent<AudioSource>();
         // Kalau kena tembak, hadap ke arah pemain (bukan karena dengar suara tembakan)
         if (health != null)
             health.OnDamaged.AddListener(OnHitByBullet);
@@ -72,6 +77,17 @@ public class FlyerEnemy : EnemyBase
 
         if (anim != null)
             anim.SetBool("isAlerted", state == State.Telegraph || state == State.Dive);
+
+        // Suara terbang ngeloop selama pemain dekat, berhenti kalau pemain menjauh
+        bool playerNear = player != null && Vector3.Distance(player.position, transform.position) <= soundRange;
+        if (flySoundSource != null)
+        {
+            if (playerNear && !flySoundSource.isPlaying)
+                flySoundSource.Play();
+            else if (!playerNear && flySoundSource.isPlaying)
+                flySoundSource.Stop();
+        }
+
         // Saat terpental, pakai velocity knockback dan jangan lakukan yang lain
         if (knockbackTimer > 0f)
         {

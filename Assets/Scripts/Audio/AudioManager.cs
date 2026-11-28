@@ -32,6 +32,7 @@ public class AudioManager : MonoBehaviour
     [Header("SFX Musuh & Combat")]
     [SerializeField] private AudioClip hitClip;        // peluru kena musuh
     [SerializeField] private AudioClip enemyDeathClip;
+    [SerializeField] private AudioClip turretShootClip;
     [SerializeField] private AudioClip explosionClip;
     [SerializeField] private AudioClip bossShootClip;
     [SerializeField] private AudioClip bossSlamClip;
@@ -98,6 +99,7 @@ public class AudioManager : MonoBehaviour
     }
     public void PlayHit() => PlaySFX(hitClip);
     public void PlayEnemyDeath() => PlaySFX(enemyDeathClip);
+    public void PlayTurretShoot() => PlaySFX(turretShootClip);
     public void PlayExplosion() => PlaySFX(explosionClip);
     public void PlayBossShoot() => PlaySFX(bossShootClip);
     public void PlayBossSlam() => PlaySFX(bossSlamClip);
