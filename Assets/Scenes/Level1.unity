@@ -187,6 +187,33 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleObject
   destroyEffectPrefab: {fileID: 0}
+--- !u!54 &3994523
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3994514}
+  serializedVersion: 5
+  m_Mass: 50
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!4 &8614268 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4888511686882377724, guid: f1a21357bfa8aa34b91516776e956da2, type: 3}
@@ -3602,6 +3629,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
       insertIndex: -1
       addedObject: {fileID: 309274707}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 309274712}
   m_SourcePrefab: {fileID: 100100000, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
 --- !u!4 &309274705 stripped
 Transform:
@@ -3671,6 +3701,33 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleObject
   destroyEffectPrefab: {fileID: 0}
+--- !u!54 &309274712
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 309274706}
+  serializedVersion: 5
+  m_Mass: 50
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1001 &311687371
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8399,6 +8456,33 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleObject
   destroyEffectPrefab: {fileID: 0}
+--- !u!54 &759692278
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 759692271}
+  serializedVersion: 5
+  m_Mass: 50
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!4 &762899472 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
@@ -10412,6 +10496,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
       insertIndex: -1
       addedObject: {fileID: 927889355}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 927889360}
   m_SourcePrefab: {fileID: 100100000, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
 --- !u!4 &927889353 stripped
 Transform:
@@ -10481,6 +10568,33 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleObject
   destroyEffectPrefab: {fileID: 0}
+--- !u!54 &927889360
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 927889354}
+  serializedVersion: 5
+  m_Mass: 50
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1001 &933293784
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17458,6 +17572,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3994518}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3994523}
   m_SourcePrefab: {fileID: 100100000, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
 --- !u!1001 &1463687919
 PrefabInstance:
@@ -18108,6 +18225,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1495166770}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1495166775}
   m_SourcePrefab: {fileID: 100100000, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
 --- !u!4 &1495166768 stripped
 Transform:
@@ -18177,6 +18297,33 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleObject
   destroyEffectPrefab: {fileID: 0}
+--- !u!54 &1495166775
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1495166769}
+  serializedVersion: 5
+  m_Mass: 50
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!4 &1495368300 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 6fddf1978f7e61e459670a4a494d7c20, type: 3}
@@ -23575,6 +23722,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
       insertIndex: -1
       addedObject: {fileID: 759692273}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 759692278}
   m_SourcePrefab: {fileID: 100100000, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
 --- !u!1001 &2029988485
 PrefabInstance:
