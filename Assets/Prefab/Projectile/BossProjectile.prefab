@@ -32,7 +32,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 12.54417}
-  m_LocalScale: {x: 6.79, y: 4, z: 4}
+  m_LocalScale: {x: 0.7, y: 0.46, z: 0.46}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -159,10 +159,16 @@ MonoBehaviour:
   damage: 2
   hitLayers:
     serializedVersion: 2
-    m_Bits: 1
+    m_Bits: 9
   playerKnockbackForce: 8
   playerKnockbackPopUp: 5
   trail: {fileID: 0}
+  fireEffect: {fileID: 0}
+  firePrefab: {fileID: 6360420542703049433, guid: 01d6f9a4f9eec864588105417ffdc3d1, type: 3}
+  fireScale: 0.6
+  fireEmissionRate: 60
+  fireStartSize: 0.7
+  fireMaxParticles: 300
 --- !u!96 &-5123185250795495202
 TrailRenderer:
   serializedVersion: 4
@@ -222,7 +228,7 @@ TrailRenderer:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 0.3313427
+        value: 1
         inSlope: -0.1674818
         outSlope: -0.1674818
         tangentMode: 0

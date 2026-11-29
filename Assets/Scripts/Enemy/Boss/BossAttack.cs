@@ -10,6 +10,9 @@ public class BossAttack : MonoBehaviour
     private Projectile bossProjectilePrefab;
     private Transform firePoint;
 
+    [Header("Tembakan Api (Lobbed)")]
+    [SerializeField] private float shootFlightTime = 1.0f; // waktu tempuh bola api (makin lama = busur makin tinggi, makin pendek = makin datar/cepat)
+
     public void Setup(float slamRadius, int slamDamage, float slamKnockback, float slamKnockbackPopUp,
                       Projectile bossProjectilePrefab, Transform firePoint)
     {
@@ -47,9 +50,17 @@ public class BossAttack : MonoBehaviour
     public void DoShoot()
     {
         if (bossProjectilePrefab == null || firePoint == null || player == null) return;
-        Vector2 dir = new Vector2(Mathf.Sign(player.position.x - transform.position.x), 0f);
-        Vector3 shootDir = new Vector3(dir.x, 0f, 0f);
-        Projectile p = Instantiate(bossProjectilePrefab, firePoint.position, Quaternion.LookRotation(shootDir));
-        p.Launch(shootDir);
+        Vector3 target = GetPlayerCenter(); // posisi terakhir player, tengah badan
+        Projectile p = Instantiate(bossProjectilePrefab, firePoint.position, Quaternion.identity);
+        p.LaunchAt(target, shootFlightTime);
+    }
+
+    // Tengah badan player (pusat CapsuleCollider). Kalau collider nggak ketemu, pakai perkiraan tinggi dada.
+    private Vector3 GetPlayerCenter()
+    {
+        Collider col = player.GetComponent<Collider>();
+        if (col == null) col = player.GetComponentInParent<Collider>();
+        if (col != null) return col.bounds.center;
+        return player.position + Vector3.up * 1.3f;
     }
 }
