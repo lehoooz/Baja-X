@@ -24,6 +24,7 @@ public class WalkerEnemy : EnemyBase
     private Transform player;
     private Animator anim;
     private BoxCollider boxCollider;
+    private AudioSource chainsawSource;
 
     protected override void Awake()
     {
@@ -31,6 +32,7 @@ public class WalkerEnemy : EnemyBase
         rb = GetComponent<Rigidbody>();
         anim = GetComponentInChildren<Animator>();
         boxCollider = GetComponent<BoxCollider>();
+        chainsawSource = GetComponent<AudioSource>();
         // Kalau kena tembak, hadap ke arah pemain (bukan karena dengar suara tembakan)
         if (health != null)
             health.OnDamaged.AddListener(OnHitByBullet);
@@ -67,6 +69,15 @@ public class WalkerEnemy : EnemyBase
                 currentSpeed = chargeSpeed;
                 isCharging = true;
             }
+        }
+        // Gergaji ngeloop selama pemain dekat, berhenti kalau pemain menjauh
+        bool playerNear = player != null && Mathf.Abs(player.position.x - transform.position.x) <= detectionRange;
+        if (chainsawSource != null)
+        {
+            if (playerNear && !chainsawSource.isPlaying)
+                chainsawSource.Play();
+            else if (!playerNear && chainsawSource.isPlaying)
+                chainsawSource.Stop();
         }
 
         // Update animasi: FoundEnemies saat charge, Walk saat patrol

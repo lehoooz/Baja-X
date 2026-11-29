@@ -180,6 +180,7 @@ public class EnemyTurret : EnemyBase
         if (anim != null)
             anim.SetTrigger("Shoot");
         GameObject bullet = Instantiate(projectilePrefab, firePoint.position, Quaternion.identity);
+        AudioManager.Instance?.PlayTurretShoot();
         Projectile p = bullet.GetComponent<Projectile>();
         if (p == null)
             return;
