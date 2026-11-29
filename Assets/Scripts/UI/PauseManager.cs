@@ -80,7 +80,8 @@ public class PauseManager : MonoBehaviour
     }
 
     public void QuitGame()
-    {
-        Application.Quit();
-    }
+{
+    Time.timeScale = 1f;
+    SceneManager.LoadScene("MainMenu");
+}
 }
