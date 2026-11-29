@@ -34,6 +34,7 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private AudioClip enemyDeathClip;
     [SerializeField] private AudioClip turretShootClip;
     [SerializeField] private AudioClip explosionClip;
+    [SerializeField] private AudioClip bossWalkClip;
     [SerializeField] private AudioClip bossShootClip;
     [SerializeField] private AudioClip bossSlamClip;
     [SerializeField] private AudioClip bossDeathClip;
@@ -104,10 +105,26 @@ public class AudioManager : MonoBehaviour
     public void PlayBossShoot() => PlaySFX(bossShootClip);
     public void PlayBossSlam() => PlaySFX(bossSlamClip);
     public void PlayBossDeath() => PlaySFX(bossDeathClip);
+    public void PlayBossWalk() => PlaySFX(bossWalkClip);
     public void PlayButtonClick() => PlaySFX(buttonClickClip);
     public void PlayCheckpoint() => PlaySFX(checkpointClip);
     public void PlayStageClear() => PlaySFX(stageClearClip);
     public void PlayGameOver() => PlaySFX(gameOverClip);
+
+
+    public void PlayBossCharge()
+    {
+        if (sfxSource == null || bossWalkClip == null) return;
+        StartCoroutine(PlayOneShotPitched(bossWalkClip, 1.5f));
+    }
+
+    private System.Collections.IEnumerator PlayOneShotPitched(AudioClip clip, float pitch)
+    {
+        sfxSource.pitch = pitch;
+        sfxSource.PlayOneShot(clip);
+        yield return new WaitForSecondsRealtime(clip.length / pitch);
+        sfxSource.pitch = 1f;
+    }
 
     // ---------- Volume (untuk slider Settings) ----------
     public void SetMusicVolume(float v)

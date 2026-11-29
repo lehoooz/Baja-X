@@ -12,6 +12,7 @@ public class BossController : EnemyBase
     private State state = State.Telegraph;
     private Phase phase = Phase.Charge;
 
+
     [Header("Mendekati Player")]
     [SerializeField] private float walkSpeed = 3f; // kecepatan jalan mendekati player (fase slam)
     [SerializeField] private float slamAttackRange = 3.5f; // jarak slam
@@ -46,6 +47,10 @@ public class BossController : EnemyBase
 
     [Header("Kematian")]
     [SerializeField] private float deathDelay = 1.0f; // jeda sebelum boss hilang, samakan dengan panjang clip Died
+
+    [Header("Suara Langkah")]
+    [SerializeField] private float walkStepInterval = 0.45f;
+    private float walkStepTimer;
 
     private Transform player;
     private Rigidbody rb;
@@ -151,6 +156,13 @@ public class BossController : EnemyBase
         movement.FacePlayer();
         movement.WalkTowardPlayer();
 
+        walkStepTimer -= Time.fixedDeltaTime;
+        if (walkStepTimer <= 0f)
+        {
+            AudioManager.Instance?.PlayBossWalk();
+            walkStepTimer = walkStepInterval;
+        }
+
         float dist = Mathf.Abs(player.position.x - transform.position.x);
         if (dist <= slamAttackRange)
         {
@@ -172,6 +184,7 @@ public class BossController : EnemyBase
                 state = State.Charge;
                 stateTimer = chargeTime;
                 bossAnim?.PlayCharge();
+                AudioManager.Instance?.PlayBossCharge();
                 break;
             case State.Slam:
                 attack.DoSlam();
@@ -179,6 +192,7 @@ public class BossController : EnemyBase
                 state = State.Slam;
                 stateTimer = slamDuration;
                 bossAnim?.PlaySlam();
+                AudioManager.Instance?.PlayBossSlam();
                 break;
             case State.Shoot:
                 attack.DoShoot();
@@ -186,6 +200,7 @@ public class BossController : EnemyBase
                 state = State.Shoot;
                 stateTimer = 0.3f;
                 bossAnim?.PlayShoot();
+                AudioManager.Instance?.PlayBossShoot();
                 break;
             default:
                 EndAttack();
@@ -275,6 +290,7 @@ public class BossController : EnemyBase
         rb.isKinematic = true; // matikan fisika supaya tidak jatuh menembus tanah
         GetComponent<Collider>().enabled = false;
         bossAnim?.PlayDie();
+        AudioManager.Instance?.PlayBossDeath();
         GameManager.Instance?.StageClear();
         Destroy(gameObject, deathDelay);
     }

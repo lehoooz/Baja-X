@@ -570,8 +570,9 @@ MonoBehaviour:
   enemyDeathClip: {fileID: 8300000, guid: 9dbd2c1ce750c754e9bf378a60339edb, type: 3}
   turretShootClip: {fileID: 8300000, guid: 02e8889e76cc23246b8185cb07ec181c, type: 3}
   explosionClip: {fileID: 8300000, guid: 9dbd2c1ce750c754e9bf378a60339edb, type: 3}
-  bossShootClip: {fileID: 0}
-  bossSlamClip: {fileID: 0}
+  bossWalkClip: {fileID: 8300000, guid: ee9f227d7ba5c48418f2bec90aa16a74, type: 3}
+  bossShootClip: {fileID: 8300000, guid: ce880e63adc3cfd4b918909ed0d37dec, type: 3}
+  bossSlamClip: {fileID: 8300000, guid: 29d5baf0efa825f4e9fca182ba82dd17, type: 3}
   bossDeathClip: {fileID: 0}
   buttonClickClip: {fileID: 0}
   checkpointClip: {fileID: 0}
@@ -1380,6 +1381,7 @@ MonoBehaviour:
   firePoint: {fileID: 227600605}
   recoveryTime: 0.8
   deathDelay: 5
+  walkStepInterval: 0.45
 --- !u!114 &1297033580
 MonoBehaviour:
   m_ObjectHideFlags: 0
