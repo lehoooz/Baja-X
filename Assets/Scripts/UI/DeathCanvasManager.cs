@@ -13,6 +13,18 @@ public class DeathCanvasManager : MonoBehaviour
         if (panel == null)
             panel = transform.Find("Panel")?.gameObject;
 
+        // Bikin background Panel full opaque (alpha 1) biar game di belakang nggak tembus.
+        if (panel != null)
+        {
+            Image panelImage = panel.GetComponent<Image>();
+            if (panelImage != null)
+            {
+                Color c = panelImage.color;
+                c.a = 1f;
+                panelImage.color = c;
+            }
+        }
+
         Button[] buttons = GetComponentsInChildren<Button>(true);
         foreach (Button b in buttons)
         {
@@ -36,6 +48,12 @@ public class DeathCanvasManager : MonoBehaviour
     {
         if (panel != null)
             panel.SetActive(true);
+
+        // Sembunyikan HUD (health bar) pas DeathCanvas nyala.
+        GameObject hud = GameObject.Find("HUDCanvas");
+        if (hud != null)
+            hud.SetActive(false);
+
         Time.timeScale = 0f;
     }
 
