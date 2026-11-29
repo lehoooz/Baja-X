@@ -19,6 +19,9 @@ public class GameManager : MonoBehaviour
     [SerializeField] private float winDelay = 1.5f;  // jeda sebelum pindah ke scene win (nanti)
     [SerializeField] private float loseDelay = 1f;   // jeda sebelum DeathCanvas muncul
 
+    [Header("Efek Mati")]
+    [SerializeField] private GameObject playerDeathEffect;
+
     public Transform Player => player;
 
     private Vector3 respawnPoint;
@@ -58,6 +61,16 @@ public class GameManager : MonoBehaviour
     {
         if (isGameEnded) return;
         isGameEnded = true;
+        // Ledakan biru di posisi pemain sebelum dia hilang.
+        if (player != null && playerDeathEffect != null)
+        {
+            Vector3 spawnPos = player.position + Vector3.up * 1.3f;
+            Collider col = player.GetComponent<Collider>();
+            if (col != null)
+                spawnPos = col.bounds.center;
+            GameObject fx = Instantiate(playerDeathEffect, spawnPos, Quaternion.identity);
+            Destroy(fx, 2f);
+        }
         // Pemain langsung hilang begitu mati — tidak melayang, tidak ada animasi.
         // Aman karena tombol restart me-reload scene dan player dibuat ulang.
         if (player != null) Destroy(player.gameObject);

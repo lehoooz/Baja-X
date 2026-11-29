@@ -19,6 +19,9 @@ public abstract class EnemyBase : MonoBehaviour
     [SerializeField] protected float hitKnockbackForce = 5f;
     [SerializeField] protected float hitKnockbackDuration = 0.2f;
 
+    [Header("Efek Hancur")]
+    [SerializeField] private GameObject deathEffectPrefab;
+
     protected Health health;
     protected Vector3 knockbackVelocity;
     protected float knockbackTimer;
@@ -36,7 +39,15 @@ public abstract class EnemyBase : MonoBehaviour
 
     protected virtual void Die()
     {
-        // Nanti: efek ledakan / drop item di sini
+        if (deathEffectPrefab != null)
+        {
+            Vector3 spawnPos = transform.position + Vector3.up * 1f;
+            Collider col = GetComponent<Collider>();
+            if (col != null)
+                spawnPos = col.bounds.center;
+            GameObject fx = Instantiate(deathEffectPrefab, spawnPos, Quaternion.identity);
+            Destroy(fx, 2f);
+        }
         AudioManager.Instance?.PlayEnemyDeath();
         Destroy(gameObject);
     }

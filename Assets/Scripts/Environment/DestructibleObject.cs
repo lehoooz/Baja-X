@@ -24,7 +24,14 @@ public class DestructibleObject : MonoBehaviour
     private void Die()
     {
         if (destroyEffectPrefab != null)
-            Instantiate(destroyEffectPrefab, transform.position, Quaternion.identity);
+        {
+            Vector3 spawnPos = transform.position + Vector3.up * 0.5f;
+            Collider col = GetComponent<Collider>();
+            if (col != null)
+                spawnPos = col.bounds.center;
+            GameObject fx = Instantiate(destroyEffectPrefab, spawnPos, Quaternion.identity);
+            Destroy(fx, 2f);
+        }
         AudioManager.Instance?.PlayExplosion();
         Destroy(gameObject);
     }

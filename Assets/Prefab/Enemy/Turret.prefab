@@ -129,6 +129,7 @@ MonoBehaviour:
   attackInterval: 1
   hitKnockbackForce: 5
   hitKnockbackDuration: 0.2
+  deathEffectPrefab: {fileID: 180128, guid: 6586ff0f14125534cae2f5d8f04b7871, type: 3}
   direction: 1
   triggerRange: 30
   triggerHeight: 2.13
