@@ -335,6 +335,7 @@ GameObject:
   - component: {fileID: 543477747}
   - component: {fileID: 543477746}
   - component: {fileID: 543477745}
+  - component: {fileID: 543477749}
   m_Layer: 0
   m_Name: AudioManager
   m_TagString: Untagged
@@ -550,6 +551,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   musicSource: {fileID: 543477746}
   sfxSource: {fileID: 543477745}
+  bossWalkSource: {fileID: 543477749}
   musicVolume: 0.5
   sfxVolume: 0.8
   stageBGM: {fileID: 8300000, guid: 819f9a39962b36a4eb2cf13270bd6158, type: 3}
@@ -570,7 +572,13 @@ MonoBehaviour:
   enemyDeathClip: {fileID: 8300000, guid: 9dbd2c1ce750c754e9bf378a60339edb, type: 3}
   turretShootClip: {fileID: 8300000, guid: 02e8889e76cc23246b8185cb07ec181c, type: 3}
   explosionClip: {fileID: 8300000, guid: 9dbd2c1ce750c754e9bf378a60339edb, type: 3}
-  bossWalkClip: {fileID: 8300000, guid: ee9f227d7ba5c48418f2bec90aa16a74, type: 3}
+  bossWalkClips:
+  - {fileID: 8300000, guid: 9e9e208001909f748b6569e6b3a388d9, type: 3}
+  - {fileID: 8300000, guid: ba9ad863be66abb4c83736b96a6f33a0, type: 3}
+  - {fileID: 8300000, guid: 7d843edab1fecb54596f9ca54b628404, type: 3}
+  - {fileID: 8300000, guid: e2943b0b0587c8841949050867c67803, type: 3}
+  - {fileID: 8300000, guid: 1a133038eda2f724e8dac5a020dc0ba8, type: 3}
+  bossWalkVolume: 1.5
   bossShootClip: {fileID: 8300000, guid: ce880e63adc3cfd4b918909ed0d37dec, type: 3}
   bossSlamClip: {fileID: 8300000, guid: 29d5baf0efa825f4e9fca182ba82dd17, type: 3}
   bossDeathClip: {fileID: 0}
@@ -593,6 +601,103 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &543477749
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 543477744}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &588021970
 GameObject:
   m_ObjectHideFlags: 0
@@ -1382,6 +1487,7 @@ MonoBehaviour:
   recoveryTime: 0.8
   deathDelay: 5
   walkStepInterval: 0.45
+  chargeStepInterval: 0.25
 --- !u!114 &1297033580
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -11,6 +11,7 @@ public class AudioManager : MonoBehaviour
     [Header("Audio Source")]
     [SerializeField] private AudioSource musicSource; // untuk BGM (loop)
     [SerializeField] private AudioSource sfxSource;   // untuk SFX (sekali main)
+    [SerializeField] private AudioSource bossWalkSource; // AudioSource khusus langkah boss, biar pitch/volume nggak ganggu SFX lain
 
     [Header("Volume (0 - 1)")]
     [SerializeField, Range(0f, 1f)] private float musicVolume = 0.5f;
@@ -34,7 +35,8 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private AudioClip enemyDeathClip;
     [SerializeField] private AudioClip turretShootClip;
     [SerializeField] private AudioClip explosionClip;
-    [SerializeField] private AudioClip bossWalkClip;
+    [SerializeField] private AudioClip[] bossWalkClips; // 5 file Dirt Chain Walk, diputar acak kayak runClips player
+    [SerializeField, Range(0f, 2f)] private float bossWalkVolume = 1.3f; // volume langkah boss (1 = sama kayak SFX lain, 1.3 = lebih keras)
     [SerializeField] private AudioClip bossShootClip;
     [SerializeField] private AudioClip bossSlamClip;
     [SerializeField] private AudioClip bossDeathClip;
@@ -61,6 +63,7 @@ public class AudioManager : MonoBehaviour
             musicSource.volume = musicVolume;
         }
         if (sfxSource != null) sfxSource.volume = sfxVolume;
+        if (bossWalkSource != null) bossWalkSource.volume = sfxVolume;
     }
 
     // ---------- BGM ----------
@@ -105,25 +108,21 @@ public class AudioManager : MonoBehaviour
     public void PlayBossShoot() => PlaySFX(bossShootClip);
     public void PlayBossSlam() => PlaySFX(bossSlamClip);
     public void PlayBossDeath() => PlaySFX(bossDeathClip);
-    public void PlayBossWalk() => PlaySFX(bossWalkClip);
     public void PlayButtonClick() => PlaySFX(buttonClickClip);
     public void PlayCheckpoint() => PlaySFX(checkpointClip);
     public void PlayStageClear() => PlaySFX(stageClearClip);
     public void PlayGameOver() => PlaySFX(gameOverClip);
 
+    // ---------- SFX Langkah Boss ----------
+    public void PlayBossWalk() => PlayBossStep(1f); // jalan normal
+    public void PlayBossCharge() => PlayBossStep(1.5f); // charge: file sama, pitch naik (dipercepat)
 
-    public void PlayBossCharge()
+    private void PlayBossStep(float pitch)
     {
-        if (sfxSource == null || bossWalkClip == null) return;
-        StartCoroutine(PlayOneShotPitched(bossWalkClip, 1.5f));
-    }
-
-    private System.Collections.IEnumerator PlayOneShotPitched(AudioClip clip, float pitch)
-    {
-        sfxSource.pitch = pitch;
-        sfxSource.PlayOneShot(clip);
-        yield return new WaitForSecondsRealtime(clip.length / pitch);
-        sfxSource.pitch = 1f;
+        if (bossWalkSource == null || bossWalkClips == null || bossWalkClips.Length == 0) return;
+        AudioClip clip = bossWalkClips[Random.Range(0, bossWalkClips.Length)];
+        bossWalkSource.pitch = pitch;
+        bossWalkSource.PlayOneShot(clip, bossWalkVolume);
     }
 
     // ---------- Volume (untuk slider Settings) ----------

@@ -24,7 +24,7 @@ public class BossController : EnemyBase
 
     [Header("Telegraph")]
     [SerializeField] private float telegraphTime = 0.5f;
-    
+
 
     [Header("Charge")]
     [SerializeField] private float chargeSpeed = 14f;
@@ -48,9 +48,10 @@ public class BossController : EnemyBase
     [Header("Kematian")]
     [SerializeField] private float deathDelay = 1.0f; // jeda sebelum boss hilang, samakan dengan panjang clip Died
 
-    [Header("Suara Langkah")]
-    [SerializeField] private float walkStepInterval = 0.45f;
-    private float walkStepTimer;
+    [Header("Suara Langkah Boss")]
+    [SerializeField] private float walkStepInterval = 0.45f;   // jeda langkah pas jalan (makin kecil = langkah makin rapat)
+    [SerializeField] private float chargeStepInterval = 0.25f; // jeda langkah pas charge (lebih rapat dari jalan)
+    private float stepTimer;
 
     private Transform player;
     private Rigidbody rb;
@@ -156,11 +157,11 @@ public class BossController : EnemyBase
         movement.FacePlayer();
         movement.WalkTowardPlayer();
 
-        walkStepTimer -= Time.fixedDeltaTime;
-        if (walkStepTimer <= 0f)
+        stepTimer -= Time.fixedDeltaTime;
+        if (stepTimer <= 0f)
         {
             AudioManager.Instance?.PlayBossWalk();
-            walkStepTimer = walkStepInterval;
+            stepTimer = walkStepInterval;
         }
 
         float dist = Mathf.Abs(player.position.x - transform.position.x);
@@ -184,7 +185,7 @@ public class BossController : EnemyBase
                 state = State.Charge;
                 stateTimer = chargeTime;
                 bossAnim?.PlayCharge();
-                AudioManager.Instance?.PlayBossCharge();
+                stepTimer = 0f;
                 break;
             case State.Slam:
                 attack.DoSlam();
@@ -210,6 +211,13 @@ public class BossController : EnemyBase
 
     private void ChargeUpdate()
     {
+        stepTimer -= Time.fixedDeltaTime;
+        if (stepTimer <= 0f)
+        {
+            AudioManager.Instance?.PlayBossCharge();
+            stepTimer = chargeStepInterval;
+        }
+
         if (charge.RunCharge(chargeDir, stateTimer))
             EndAttack();
     }
@@ -240,6 +248,7 @@ public class BossController : EnemyBase
             {
                 state = State.Approach;
                 bossAnim?.PlayWalk(true);
+                stepTimer = 0f;
                 Debug.Log("[Boss] Approach (fase Slam)");
             }
             else
