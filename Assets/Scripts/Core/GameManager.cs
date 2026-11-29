@@ -88,8 +88,12 @@ public class GameManager : MonoBehaviour
     {
         if (isGameEnded) return;
         isGameEnded = true;
-        AudioManager.Instance?.PlayDeath();
-        Debug.Log("STAGE CLEAR! (win scene belum dibuat, nanti pindah scene di sini)");
-        // NANTI: load scene win di sini setelah winDelay.
+        StartCoroutine(ShowWinAfterDelay());
+    }
+
+    private System.Collections.IEnumerator ShowWinAfterDelay()
+    {
+        yield return new WaitForSeconds(winDelay);
+        LoadingScreenManager.LoadScene("CutsceneEnding");
     }
 }
