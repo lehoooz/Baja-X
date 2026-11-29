@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 
 /// <summary>
-/// Mengatur alur game: game over saat pemain mati, stage clear saat boss mati.
+/// Mengatur alur game: game over saat pemain mati (DeathCanvas), stage clear saat boss mati (scene baru, nanti).
 /// </summary>
 public class GameManager : MonoBehaviour
 {
@@ -13,11 +13,11 @@ public class GameManager : MonoBehaviour
     [SerializeField] private Transform initialSpawnPoint; // boleh kosong, pakai posisi awal pemain
 
     [Header("UI")]
-    [SerializeField] private UIManager uiManager;
+    [SerializeField] private DeathCanvasManager deathCanvasManager;
 
     [Header("Win / Lose")]
-    [SerializeField] private float winDelay = 1.5f;  // jeda sebelum panel Stage Clear muncul
-    [SerializeField] private float loseDelay = 1f;   // jeda sebelum panel Game Over muncul
+    [SerializeField] private float winDelay = 1.5f;  // jeda sebelum pindah ke scene win (nanti)
+    [SerializeField] private float loseDelay = 1f;   // jeda sebelum DeathCanvas muncul
 
     public Transform Player => player;
 
@@ -67,8 +67,8 @@ public class GameManager : MonoBehaviour
     private System.Collections.IEnumerator ShowGameOverAfterDelay()
     {
         yield return new WaitForSeconds(loseDelay);
-        if (uiManager != null) uiManager.ShowGameOver();
-        else Debug.LogError("[GameManager] UIManager belum di-drag di Inspector GameManager!");
+        if (deathCanvasManager != null) deathCanvasManager.Show();
+        else Debug.LogError("[GameManager] DeathCanvasManager belum di-drag di Inspector GameManager!");
     }
 
     public void StageClear()
@@ -76,14 +76,7 @@ public class GameManager : MonoBehaviour
         if (isGameEnded) return;
         isGameEnded = true;
         AudioManager.Instance?.PlayDeath();
-        Debug.Log("STAGE CLEAR!");
-        StartCoroutine(ShowStageClearAfterDelay());
-    }
-
-    private System.Collections.IEnumerator ShowStageClearAfterDelay()
-    {
-        yield return new WaitForSeconds(winDelay);
-        if (uiManager != null) uiManager.ShowStageClear();
-        else Debug.LogError("[GameManager] UIManager belum di-drag di Inspector GameManager!");
+        Debug.Log("STAGE CLEAR! (win scene belum dibuat, nanti pindah scene di sini)");
+        // NANTI: load scene win di sini setelah winDelay.
     }
 }
