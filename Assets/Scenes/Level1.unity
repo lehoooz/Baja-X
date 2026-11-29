@@ -459,6 +459,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Big_tree (8)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 47d3c10db9625b8439201050e35449a2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -662,6 +666,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_trunk1 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6fddf1978f7e61e459670a4a494d7c20, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -724,6 +732,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals1 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -780,6 +792,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: f26ec166b4e351f4191cdb0d80b5b1ee, type: 3}
       propertyPath: m_Name
       value: Tree_fallentrunk2 (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f26ec166b4e351f4191cdb0d80b5b1ee, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -849,6 +865,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: dcb5fd652ef52b54b9c3d3dc6a664ccc, type: 3}
       propertyPath: m_Name
       value: Cone (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: dcb5fd652ef52b54b9c3d3dc6a664ccc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1063,6 +1083,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_trunk1 (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6fddf1978f7e61e459670a4a494d7c20, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1119,6 +1143,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
       propertyPath: m_Name
       value: branch_decals2 (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1181,6 +1209,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: e35be36225885b64190ded6a7855d478, type: 3}
       propertyPath: m_Name
       value: Tree_trunk2 (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e35be36225885b64190ded6a7855d478, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1249,6 +1281,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_trunk3 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a8f57ee88e1ae3449ba194d22bfc6e93, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1310,6 +1346,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: f26ec166b4e351f4191cdb0d80b5b1ee, type: 3}
       propertyPath: m_Name
       value: Tree_fallentrunk2 (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f26ec166b4e351f4191cdb0d80b5b1ee, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1384,6 +1424,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 29561ccff77580040bb8c22a3cec8eef, type: 3}
       propertyPath: m_Name
       value: Barrel3
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 29561ccff77580040bb8c22a3cec8eef, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1468,6 +1512,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Big_tree (11)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 47d3c10db9625b8439201050e35449a2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1528,6 +1576,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 954315bf8cf466e46844a206a93b12ba, type: 3}
       propertyPath: m_Name
       value: Wooden_block
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 954315bf8cf466e46844a206a93b12ba, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1684,6 +1736,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 0d7ef08c8ba485d429152eaaa7e1f1b1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1763,7 +1819,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!65 &165558106
 BoxCollider:
@@ -1976,6 +2032,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 38344e6654dee35459af6b27718e6afc, type: 3}
       propertyPath: m_Name
       value: stone_decals1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 38344e6654dee35459af6b27718e6afc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2224,6 +2284,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_topbranch (9)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: af604d24b8d039f4ca589f9b322214ae, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2323,7 +2387,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &200545637
 Transform:
@@ -2470,6 +2534,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals2 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2535,6 +2603,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 38344e6654dee35459af6b27718e6afc, type: 3}
       propertyPath: m_Name
       value: stone_decals1 (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 38344e6654dee35459af6b27718e6afc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2604,6 +2676,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: a0db65d642cf9484a839eedaa11516b0, type: 3}
       propertyPath: m_Name
       value: Barrel1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a0db65d642cf9484a839eedaa11516b0, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2722,6 +2798,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_topbranch
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: af604d24b8d039f4ca589f9b322214ae, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2750,7 +2830,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &255756674
 Transform:
@@ -2931,6 +3011,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a8f57ee88e1ae3449ba194d22bfc6e93, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3082,7 +3166,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &271458062
 Transform:
@@ -3246,6 +3330,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cone
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: dcb5fd652ef52b54b9c3d3dc6a664ccc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3399,7 +3487,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &294324698
 Transform:
@@ -3567,6 +3655,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3731,6 +3823,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tire (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 062740e4ade8f764eb03762cce13c727, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3792,6 +3888,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: c8295bd449d4c9643b4452f8d9e983e5, type: 3}
       propertyPath: m_Name
       value: Tree_branch2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c8295bd449d4c9643b4452f8d9e983e5, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3906,6 +4006,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
       propertyPath: m_Name
       value: branch_decals1 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4060,7 +4164,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!65 &356306013
 BoxCollider:
@@ -4297,7 +4401,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!65 &385211109
 BoxCollider:
@@ -4544,6 +4648,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tire (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 062740e4ade8f764eb03762cce13c727, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4718,6 +4826,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Lighting
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 52a883b33d3c2734181400253d63d266, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4745,7 +4857,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!65 &427617282
 BoxCollider:
@@ -4892,6 +5004,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals2 (10)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4977,7 +5093,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &438866544
 Transform:
@@ -5133,6 +5249,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wooden_block (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 954315bf8cf466e46844a206a93b12ba, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5222,6 +5342,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Barrel2
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3911697bc5a25174e9d5d30ec2605382, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5249,7 +5373,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &478249715
 Transform:
@@ -5406,6 +5530,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_trunk2 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e35be36225885b64190ded6a7855d478, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5467,6 +5595,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wooden_block (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 954315bf8cf466e46844a206a93b12ba, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5523,6 +5655,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 062740e4ade8f764eb03762cce13c727, type: 3}
       propertyPath: m_Name
       value: Tire
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 062740e4ade8f764eb03762cce13c727, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6033,6 +6169,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals2 (16)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6114,6 +6254,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: f26ec166b4e351f4191cdb0d80b5b1ee, type: 3}
       propertyPath: m_Layer
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f26ec166b4e351f4191cdb0d80b5b1ee, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6324,6 +6468,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals1 (13)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6414,7 +6562,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &590316441
 Transform:
@@ -6580,6 +6728,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals2 (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6602,7 +6754,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &602780056
 Transform:
@@ -6754,6 +6906,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals2 (18)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6835,7 +6991,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &611496081
 Transform:
@@ -7001,6 +7157,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_fallentrunk (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 68a90fdb804a1254c999582076622c7a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7062,6 +7222,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 76f8e5dcceaabc04b9296a4d7181f445, type: 3}
       propertyPath: m_Name
       value: Pallet
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 76f8e5dcceaabc04b9296a4d7181f445, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7259,6 +7423,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 38344e6654dee35459af6b27718e6afc, type: 3}
       propertyPath: m_Name
       value: stone_decals1 (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 38344e6654dee35459af6b27718e6afc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7513,6 +7681,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals2 (12)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7575,6 +7747,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals1 (10)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7631,6 +7807,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 6fddf1978f7e61e459670a4a494d7c20, type: 3}
       propertyPath: m_Name
       value: Tree_trunk1 (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6fddf1978f7e61e459670a4a494d7c20, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7784,6 +7964,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 38344e6654dee35459af6b27718e6afc, type: 3}
       propertyPath: m_Name
       value: stone_decals1 (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 38344e6654dee35459af6b27718e6afc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7978,7 +8162,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!65 &736436146
 BoxCollider:
@@ -8489,6 +8673,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals1 (14)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8660,6 +8848,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
       propertyPath: m_Name
       value: branch_decals2 (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -8875,6 +9067,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_trunk1 (8)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6fddf1978f7e61e459670a4a494d7c20, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8965,7 +9161,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!65 &787057950
 BoxCollider:
@@ -9079,7 +9275,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &789660811
 Transform:
@@ -9200,6 +9396,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: c8295bd449d4c9643b4452f8d9e983e5, type: 3}
       propertyPath: m_Layer
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c8295bd449d4c9643b4452f8d9e983e5, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -9326,6 +9526,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Big_tree (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 47d3c10db9625b8439201050e35449a2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9386,6 +9590,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 5b08298e5f30d0f4cbf36484c7b4f22e, type: 3}
       propertyPath: m_Name
       value: Tree_trunksmall2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 5b08298e5f30d0f4cbf36484c7b4f22e, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -9460,6 +9668,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_fallentrunk2 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f26ec166b4e351f4191cdb0d80b5b1ee, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9485,6 +9697,10 @@ PrefabInstance:
     - target: {fileID: 3661019735632547651, guid: 665bf519ac61f3348ae7d1e45aeb7187, type: 3}
       propertyPath: m_Name
       value: Box (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3661019735632547651, guid: 665bf519ac61f3348ae7d1e45aeb7187, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4144823081415923193, guid: 665bf519ac61f3348ae7d1e45aeb7187, type: 3}
       propertyPath: m_LocalPosition.x
@@ -9597,6 +9813,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wooden_block (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 954315bf8cf466e46844a206a93b12ba, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9658,6 +9878,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wooden_plank3
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 100a687e114ac104983acf955d676791, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9685,7 +9909,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!65 &857944153
 BoxCollider:
@@ -9832,6 +10056,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_trunk3 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a8f57ee88e1ae3449ba194d22bfc6e93, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9854,7 +10082,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &865085421
 Transform:
@@ -10001,6 +10229,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Barrel2 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3911697bc5a25174e9d5d30ec2605382, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10063,6 +10295,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wooden_block (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 954315bf8cf466e46844a206a93b12ba, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10119,6 +10355,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
       propertyPath: m_Name
       value: branch_decals2 (15)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -10177,6 +10417,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_trunk3
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a8f57ee88e1ae3449ba194d22bfc6e93, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10200,7 +10444,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &885614890
 Transform:
@@ -10536,6 +10780,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_trunksmall3
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e8776844de5a09a4f9d12393858a46a2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10593,6 +10841,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals2 (14)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10649,6 +10901,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
       propertyPath: m_Name
       value: branch_decals1 (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -10763,6 +11019,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 6fddf1978f7e61e459670a4a494d7c20, type: 3}
       propertyPath: m_Name
       value: Tree_trunk1 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6fddf1978f7e61e459670a4a494d7c20, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -10908,6 +11168,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -11136,6 +11400,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals1 (9)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11205,6 +11473,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_topbranch (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: af604d24b8d039f4ca589f9b322214ae, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11261,6 +11533,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: e33809e01ef08df4b9e7bb75f0da7671, type: 3}
       propertyPath: m_Name
       value: stone_decals2 (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e33809e01ef08df4b9e7bb75f0da7671, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -11329,6 +11605,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals1 (17)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11385,6 +11665,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
       propertyPath: m_Name
       value: branch_decals1 (12)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -11454,6 +11738,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: dcb5fd652ef52b54b9c3d3dc6a664ccc, type: 3}
       propertyPath: m_Name
       value: Cone (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: dcb5fd652ef52b54b9c3d3dc6a664ccc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -11922,6 +12210,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_branch1 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 0d7ef08c8ba485d429152eaaa7e1f1b1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12041,6 +12333,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 5b08298e5f30d0f4cbf36484c7b4f22e, type: 3}
       propertyPath: m_Name
       value: Tree_trunksmall2 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 5b08298e5f30d0f4cbf36484c7b4f22e, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -12171,6 +12467,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wooden_block (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 954315bf8cf466e46844a206a93b12ba, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12285,6 +12585,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals2 (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12341,6 +12645,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: e33809e01ef08df4b9e7bb75f0da7671, type: 3}
       propertyPath: m_Name
       value: stone_decals2 (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e33809e01ef08df4b9e7bb75f0da7671, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -12408,6 +12716,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_branch1
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 0d7ef08c8ba485d429152eaaa7e1f1b1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12464,6 +12776,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
       propertyPath: m_Name
       value: branch_decals2 (11)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -12602,7 +12918,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1039118530
 Transform:
@@ -12832,6 +13148,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Lighting2
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 7a33b713344b0b141920aac0752daced, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12897,6 +13217,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 954315bf8cf466e46844a206a93b12ba, type: 3}
       propertyPath: m_Name
       value: Wooden_block (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 954315bf8cf466e46844a206a93b12ba, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -13164,6 +13488,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a8f57ee88e1ae3449ba194d22bfc6e93, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13220,7 +13548,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!65 &1091182665
 BoxCollider:
@@ -13367,6 +13695,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_trunk2 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e35be36225885b64190ded6a7855d478, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13423,6 +13755,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: af604d24b8d039f4ca589f9b322214ae, type: 3}
       propertyPath: m_Name
       value: Tree_topbranch (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: af604d24b8d039f4ca589f9b322214ae, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -13496,6 +13832,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 47d3c10db9625b8439201050e35449a2, type: 3}
       propertyPath: m_Name
       value: Big_tree (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 47d3c10db9625b8439201050e35449a2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -13595,6 +13935,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_trunk1 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6fddf1978f7e61e459670a4a494d7c20, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13671,6 +14015,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 0d7ef08c8ba485d429152eaaa7e1f1b1, type: 3}
       propertyPath: m_Layer
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 0d7ef08c8ba485d429152eaaa7e1f1b1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -13858,6 +14206,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Big_tree (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 47d3c10db9625b8439201050e35449a2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13914,6 +14266,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: e33809e01ef08df4b9e7bb75f0da7671, type: 3}
       propertyPath: m_Name
       value: stone_decals2 (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e33809e01ef08df4b9e7bb75f0da7671, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -13972,6 +14328,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals1 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -14028,6 +14388,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 47d3c10db9625b8439201050e35449a2, type: 3}
       propertyPath: m_Name
       value: Big_tree
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 47d3c10db9625b8439201050e35449a2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -14090,6 +14454,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Big_tree (12)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 47d3c10db9625b8439201050e35449a2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -14117,7 +14485,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1141334713
 Transform:
@@ -14265,7 +14633,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1154867935
 Transform:
@@ -14416,6 +14784,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: e33809e01ef08df4b9e7bb75f0da7671, type: 3}
       propertyPath: m_Name
       value: stone_decals2 (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e33809e01ef08df4b9e7bb75f0da7671, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -14707,6 +15079,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: stone_decals1 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 38344e6654dee35459af6b27718e6afc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -14734,7 +15110,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1198151096
 Transform:
@@ -14897,6 +15273,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Big_tree (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 47d3c10db9625b8439201050e35449a2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15030,6 +15410,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_trunksmall3 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e8776844de5a09a4f9d12393858a46a2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15122,6 +15506,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: e33809e01ef08df4b9e7bb75f0da7671, type: 3}
       propertyPath: m_Name
       value: stone_decals2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e33809e01ef08df4b9e7bb75f0da7671, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -15311,6 +15699,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_fallentrunk
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 68a90fdb804a1254c999582076622c7a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15377,6 +15769,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: af604d24b8d039f4ca589f9b322214ae, type: 3}
       propertyPath: m_Name
       value: Tree_topbranch (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: af604d24b8d039f4ca589f9b322214ae, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -15504,7 +15900,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1270841259
 Transform:
@@ -15777,6 +16173,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pallet (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 76f8e5dcceaabc04b9296a4d7181f445, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15860,6 +16260,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: stone_decals2 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e33809e01ef08df4b9e7bb75f0da7671, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15936,6 +16340,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 0d7ef08c8ba485d429152eaaa7e1f1b1, type: 3}
       propertyPath: m_Layer
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 0d7ef08c8ba485d429152eaaa7e1f1b1, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -16028,6 +16436,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Big_tree (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 47d3c10db9625b8439201050e35449a2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16084,6 +16496,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
       propertyPath: m_Name
       value: branch_decals2 (17)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -16356,6 +16772,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_trunk1 (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6fddf1978f7e61e459670a4a494d7c20, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16412,6 +16832,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
       propertyPath: m_Name
       value: branch_decals2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -16475,6 +16899,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Big_tree (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 47d3c10db9625b8439201050e35449a2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16498,7 +16926,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1338016722
 Transform:
@@ -16688,6 +17116,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: stone_decals1 (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 38344e6654dee35459af6b27718e6afc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16744,6 +17176,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
       propertyPath: m_Name
       value: branch_decals1 (18)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -16815,6 +17251,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_trunksmall3 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e8776844de5a09a4f9d12393858a46a2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16842,7 +17282,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 0
 --- !u!65 &1363134687
 BoxCollider:
@@ -17077,6 +17517,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
       propertyPath: m_Name
       value: branch_decals1 (20)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -17396,6 +17840,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_fallentrunk2 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f26ec166b4e351f4191cdb0d80b5b1ee, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -17688,6 +18136,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals1 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -17761,6 +18213,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Big_tree (10)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 47d3c10db9625b8439201050e35449a2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -17821,6 +18277,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 68a90fdb804a1254c999582076622c7a, type: 3}
       propertyPath: m_Layer
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 68a90fdb804a1254c999582076622c7a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -17944,7 +18404,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!65 &1435219640
 BoxCollider:
@@ -18081,7 +18541,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1442112767
 Transform:
@@ -18249,6 +18709,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: stone_decals1 (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 38344e6654dee35459af6b27718e6afc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18306,6 +18770,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals1 (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18322,6 +18790,18 @@ PrefabInstance:
     - target: {fileID: 451070811299729235, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
       propertyPath: m_Name
       value: Background
+      objectReference: {fileID: 0}
+    - target: {fileID: 451070811299729235, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 514476801041484995, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 610306065671641672, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 1174920847957673532, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
       propertyPath: m_LocalPosition.x
@@ -18370,6 +18850,22 @@ PrefabInstance:
     - target: {fileID: 1448625729810891817, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
       propertyPath: m_LocalPosition.z
       value: 237
+      objectReference: {fileID: 0}
+    - target: {fileID: 1947236080080624774, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 2416563571102736891, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 2468930243116890383, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 2570852062148901612, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3010081780494194498, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
       propertyPath: m_LocalScale.x
@@ -18435,6 +18931,34 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -2.7
       objectReference: {fileID: 0}
+    - target: {fileID: 3561085914072671333, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3590908366457424865, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 4188440467165331167, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 4840786167937613292, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 6251673111400873476, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 7137981522937837615, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8071145216731787437, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 8417462901192950058, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
       propertyPath: m_LocalPosition.y
       value: 33.5
@@ -18442,6 +18966,18 @@ PrefabInstance:
     - target: {fileID: 8417462901192950058, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
       propertyPath: m_LocalPosition.z
       value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 8452178330314716570, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8676410860043456655, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 9194948861021576080, guid: 1e2e3e06d8d290749b62549886e9c084, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -18812,6 +19348,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_topbranch (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: af604d24b8d039f4ca589f9b322214ae, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18884,6 +19424,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -19276,7 +19820,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!65 &1526995114
 BoxCollider:
@@ -19388,7 +19932,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1530088857
 Transform:
@@ -19601,6 +20145,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 100a687e114ac104983acf955d676791, type: 3}
       propertyPath: m_Name
       value: Wooden_plank3 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 100a687e114ac104983acf955d676791, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -19895,6 +20443,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Big_tree (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 47d3c10db9625b8439201050e35449a2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -20045,6 +20597,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: stone_decals1 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 38344e6654dee35459af6b27718e6afc, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -20167,7 +20723,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!65 &1626569259
 BoxCollider:
@@ -20313,6 +20869,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
       propertyPath: m_Name
       value: branch_decals1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -20536,6 +21096,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 5ff40543892ae6147934b540901af222, type: 3}
       propertyPath: m_Name
       value: Tree_trunksmall1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 5ff40543892ae6147934b540901af222, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -21008,6 +21572,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals2 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -21085,6 +21653,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_fallentrunk2 (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f26ec166b4e351f4191cdb0d80b5b1ee, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -21107,7 +21679,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!65 &1734236268
 BoxCollider:
@@ -21254,6 +21826,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals2 (13)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -21310,6 +21886,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
       propertyPath: m_Name
       value: branch_decals1 (19)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -21520,6 +22100,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_trunk3 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a8f57ee88e1ae3449ba194d22bfc6e93, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -21577,6 +22161,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals1 (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -21633,6 +22221,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: e35be36225885b64190ded6a7855d478, type: 3}
       propertyPath: m_Name
       value: Tree_trunk2 (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e35be36225885b64190ded6a7855d478, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -22222,6 +22814,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tire (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 062740e4ade8f764eb03762cce13c727, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -22293,6 +22889,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: f26ec166b4e351f4191cdb0d80b5b1ee, type: 3}
       propertyPath: m_Name
       value: Tree_fallentrunk2 (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f26ec166b4e351f4191cdb0d80b5b1ee, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -22377,6 +22977,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_trunk1 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6fddf1978f7e61e459670a4a494d7c20, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -22399,7 +23003,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1845514284
 Transform:
@@ -22546,6 +23150,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals2 (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -22618,6 +23226,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals1 (16)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -22674,6 +23286,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: a8f57ee88e1ae3449ba194d22bfc6e93, type: 3}
       propertyPath: m_Name
       value: Tree_trunk3 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a8f57ee88e1ae3449ba194d22bfc6e93, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -22854,7 +23470,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1910823801
 Transform:
@@ -23010,6 +23626,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 47d3c10db9625b8439201050e35449a2, type: 3}
       propertyPath: m_Name
       value: Big_tree (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 47d3c10db9625b8439201050e35449a2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -23500,6 +24120,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pallet (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 76f8e5dcceaabc04b9296a4d7181f445, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -23537,7 +24161,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &2001885987
 Transform:
@@ -23689,6 +24313,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_trunk1
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6fddf1978f7e61e459670a4a494d7c20, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -23745,6 +24373,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: af604d24b8d039f4ca589f9b322214ae, type: 3}
       propertyPath: m_Name
       value: Tree_topbranch (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: af604d24b8d039f4ca589f9b322214ae, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -23929,7 +24561,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &2020043290
 Transform:
@@ -24150,6 +24782,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_topbranch (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: af604d24b8d039f4ca589f9b322214ae, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -24207,6 +24843,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals1 (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -24234,11 +24874,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 24.740067
+      value: 21.42
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 27.1106
+      value: 30.3
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
       propertyPath: m_LocalPosition.z
@@ -24279,6 +24919,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: ec6b6ccca9d1d4940971b6f03dea919f, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -24410,6 +25054,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_topbranch (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: af604d24b8d039f4ca589f9b322214ae, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -24466,6 +25114,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: e35be36225885b64190ded6a7855d478, type: 3}
       propertyPath: m_Name
       value: Tree_trunk2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e35be36225885b64190ded6a7855d478, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -24733,6 +25385,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals1 (15)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -24760,7 +25416,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!65 &2097949241
 BoxCollider:
@@ -24985,6 +25641,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_topbranch (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: af604d24b8d039f4ca589f9b322214ae, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -25041,6 +25701,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
       propertyPath: m_Name
       value: branch_decals2 (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -25170,6 +25834,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: branch_decals2 (9)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06c952705490b98469a7f815c924d41d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -25289,6 +25957,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tree_fallentrunk (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 68a90fdb804a1254c999582076622c7a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -25345,6 +26017,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
       propertyPath: m_Name
       value: branch_decals1 (11)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f5fb7be583f322943aec9f9f19ba430d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -25569,9 +26245,13 @@ PrefabInstance:
       propertyPath: m_Name
       value: Box
       objectReference: {fileID: 0}
+    - target: {fileID: 3661019735632547651, guid: 665bf519ac61f3348ae7d1e45aeb7187, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4144823081415923193, guid: 665bf519ac61f3348ae7d1e45aeb7187, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 22.539967
+      value: 21.29
       objectReference: {fileID: 0}
     - target: {fileID: 4144823081415923193, guid: 665bf519ac61f3348ae7d1e45aeb7187, type: 3}
       propertyPath: m_LocalPosition.y
