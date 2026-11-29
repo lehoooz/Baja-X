@@ -102,6 +102,7 @@ public class PlayerDash : MonoBehaviour
         Collider[] hits = Physics.OverlapCapsule(top, bottom, playerCollider.radius);
         foreach (Collider hit in hits)
         {
+            if (hit.isTrigger) continue;
             // musuh (tidak termasuk boss)
             EnemyBase enemy = hit.GetComponentInParent<EnemyBase>();
             if (enemy != null && !(enemy is BossController) && !dashHitEnemies.Contains(enemy))
