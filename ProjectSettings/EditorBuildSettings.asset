@@ -15,6 +15,12 @@ EditorBuildSettings:
     path: Assets/Scenes/Loading.unity
     guid: 1e7312b07e4d5f049ad93d0bfc6cd1d6
   - enabled: 1
+    path: Assets/Scenes/CutsceneIntro.unity
+    guid: 17bf3da80f710ab46b8831c2dc0f41d2
+  - enabled: 1
+    path: Assets/Scenes/CutsceneEnding.unity
+    guid: 890eeff287bbef84eabdf2d76bf01b1d
+  - enabled: 1
     path: Assets/Scenes/Level1.unity
     guid: b7a2ad792bdb22a42af7080bf63f3543
   - enabled: 1
