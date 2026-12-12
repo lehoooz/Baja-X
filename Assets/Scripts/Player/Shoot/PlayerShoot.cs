@@ -37,7 +37,7 @@ public class PlayerShoot : MonoBehaviour
             return;
         }
 
-        isShooting = movement.Actions.Player.Attack.IsPressed()
+        isShooting = (movement.Actions.Player.Attack.IsPressed() || IoTInput.Tembak)
             && !movement.isDashing
             && !movement.isGrabbingLedge;
 

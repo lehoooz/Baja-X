@@ -82,6 +82,14 @@ public class PlayerMovement : MonoBehaviour
     {
         RawMoveInput = Actions.Player.Move.ReadValue<Vector2>();
 
+        if (IoTInput.GerakX != 0f)
+            RawMoveInput = new Vector2(IoTInput.GerakX, RawMoveInput.y);
+        if (IoTInput.Lompat)
+        {
+            IoTInput.Lompat = false;
+            Jumping(default);
+        }
+
         if (WallJumpLockCounter > 0f)
         {
             WallJumpLockCounter -= Time.deltaTime;
