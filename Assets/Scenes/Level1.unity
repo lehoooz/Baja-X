@@ -8750,7 +8750,7 @@ Transform:
   m_GameObject: {fileID: 742200346}
   serializedVersion: 2
   m_LocalRotation: {x: 0.014049449, y: 0, z: 0, w: 0.9999013}
-  m_LocalPosition: {x: -1.4603729, y: 5.020084, z: -14.682676}
+  m_LocalPosition: {x: -1.4806519, y: 5.020084, z: -14.682676}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -26422,6 +26422,52 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 6fddf1978f7e61e459670a4a494d7c20, type: 3}
   m_PrefabInstance: {fileID: 1104595341}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2040611247
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2040611249}
+  - component: {fileID: 2040611248}
+  m_Layer: 0
+  m_Name: Blockchain
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2040611248
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2040611247}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ace50f22b211e941b1028e10344b4af, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BlockchainClient
+  alamatNode: http://localhost:8080
+  namaPemain: Pemain 1
+--- !u!4 &2040611249
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2040611247}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4.70961, y: 2.61102, z: -0.0847}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &2041819608 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6360420542703049432, guid: 8fcb9d2d43929c04f8c70c38581418d4, type: 3}
@@ -28048,3 +28094,4 @@ SceneRoots:
   - {fileID: 2062016694}
   - {fileID: 459813241}
   - {fileID: 996397152}
+  - {fileID: 2040611249}
